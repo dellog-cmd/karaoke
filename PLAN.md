@@ -56,7 +56,7 @@ src/
 ## Feuille de route
 
 1. ✅ Analyse des besoins et architecture (ce document).
-2. Lecteur V1 : MP3 + LRC, paroles plein écran ligne par ligne, lecture/pause, avance/retour, volume, masquer les paroles.
+2. ✅ Lecteur V1 : MP3 + LRC, paroles plein écran ligne par ligne, lecture/pause, avance/retour, volume, masquer les paroles.
 3. Tests avec quelques MP3 + LRC (fichiers personnels ou factices).
 4. Bibliothèque, recherche, playlists, favoris ; import du catalogue initial.
 5. Tonalité (± demi-tons) et tempo.
@@ -64,6 +64,17 @@ src/
 7. Diffusion TV (étude Chromecast) et télécommande.
 
 Une étape à la fois ; chaque version doit être fonctionnelle et testable.
+
+## État de la V1 (étape 2)
+
+- Import d'un fichier audio (MP3, WAV, OGG, M4A, FLAC) + paroles (LRC, SRT) par glisser-déposer ou sélection.
+- Paroles plein écran, ligne courante centrée et mise en évidence ; clic sur une ligne = aller à ce moment.
+- Lecture/pause, ±10 s, barre de position, volume (mémorisé), masquer les paroles, plein écran.
+- Réglage du décalage des paroles (±0,1 s) pour corriger un LRC mal calé.
+- Raccourcis clavier : Espace, ←/→ (±5 s), ↑/↓ (volume), H (paroles), F (plein écran).
+- Chanson de démonstration générée localement (mélodie synthétisée + LRC original).
+- Lecture via HTMLAudioElement ; passage à Web Audio + SoundTouch prévu à l'étape 5.
+- Pas encore de bibliothèque : les fichiers ne sont pas conservés entre deux ouvertures (étape 4).
 
 ## Catalogue initial
 
